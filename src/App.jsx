@@ -262,32 +262,6 @@ export default function App() {
 
   const certificates = [
     {
-      title: 'Belajar Dasar Pemrograman Web',
-      issuer: 'Dicoding Academy',
-      date: '2024',
-      credentialId: 'DICODING-WEB-8821',
-      icon: Code2
-    },
-    {
-      title: 'Full-Stack JavaScript Developer',
-      issuer: 'BuildWithAngga',
-      date: '2023',
-      credentialId: 'BWA-FSJS-9021',
-      icon: Globe
-    },
-    {
-      title: 'Responsive Web Design Certification',
-      issuer: 'freeCodeCamp',
-      date: '2023',
-      credentialId: 'FCC-RWD-1102',
-      icon: Sparkles
-    },
-    {
-      title: 'Git & GitHub Version Control Professional',
-      issuer: 'Coursera / Google',
-      date: '2023',
-      credentialId: 'COURSERA-GIT-4412',
-      icon: Terminal
     }
   ];
 
