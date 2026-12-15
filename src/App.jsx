@@ -249,15 +249,6 @@ export default function App() {
       demoUrl: '#',
       githubUrl: '#'
     },
-    {
-      id: 4,
-      title: '360° Virtual Campus Tour',
-      desc: 'Pengalaman tur kampus interaktif berbasis web 3D dengan Three.js dan hotspot informasi interaktif.',
-      tags: ['Three.js', 'JavaScript', 'HTML5/CSS3'],
-      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80',
-      demoUrl: '#',
-      githubUrl: '#'
-    }
   ];
 
   const certificates = [
