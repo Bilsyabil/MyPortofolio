@@ -179,8 +179,7 @@ export default function App() {
   // --- Data Arrays ---
   const roles = [
     'Junior Developer',
-    'Tech Enthusiast',
-    'Full Stack Developer',
+    'Vibe Coding',
     'Problem Solver'
   ];
 
@@ -249,6 +248,15 @@ export default function App() {
       demoUrl: '#',
       githubUrl: '#'
     },
+    {
+      id 4,
+      Title: ' Editor Photobooth ',
+      desc: ' Sistem Editor Photobooth Website '
+      tags: [' Javascript', 'CSS'],
+      Image: ' '
+      demoUrl: '#',
+      githubUrl: '#'
+    }
   ];
 
   const certificates = [
